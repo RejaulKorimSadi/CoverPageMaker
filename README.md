@@ -35,5 +35,5 @@
 ### Clone the Repository
 
 ```bash
-https://github.com/MuhammadSadi1/CoverPageMaker.git
+git clone https://github.com/RejaulKorimSadi/CoverPageMaker.git
 cd CoverPageMaker
